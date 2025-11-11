@@ -1,0 +1,200 @@
+========================================
+   PRE-LAUNCH CHECKLIST
+   RYTTOL PHARMA Website
+========================================
+
+✓ = COMPLETE  ⚠ = NEEDS ATTENTION  ☐ = TODO
+
+CONTENT VERIFICATION:
+=====================
+
+☐ 1. COMPANY INFORMATION
+   - Company Name: RYTTOL PHARMA
+   - Email: dsr@ryttolpharma.in
+   - Address: Rohini Sector 35, Delhi 110042, India
+
+☐ 2. PRODUCT INFORMATION (4 Products)
+   Product 1: RESOL PLUS
+   - Composition: Carboxymethylcellulose Sodium 0.5%
+   - Description: Check accuracy
+   
+   Product 2: RESOL MOX
+   - Composition: Moxifloxacin 0.5%
+   - Description: Check accuracy
+   
+   Product 3: RESOL LP
+   - Composition: Moxifloxacin 0.5% + Loteprednol 0.5%
+   - Description: Check accuracy
+   
+   Product 4: RESOL P Gel
+   - Composition: Carboxymethylcellulose Sodium 1.0%
+   - Description: Check accuracy
+
+☐ 3. ABOUT US SECTION
+   - Text: "RYTTOL PHARMA delivers evidence-based 
+           ophthalmic products prioritizing comfort 
+           and effectiveness"
+   - Features listed correctly
+
+IMAGES TO ADD:
+==============
+
+⚠ REQUIRED - Add these images to the folder:
+
+☐ logo.png - RYTTOL PHARMA logo (for navbar & favicon)
+☐ hero-image.jpg - Woman using eye drops (home section)
+☐ lab-image.jpg - Laboratory/research facility (about section)
+☐ product1.jpg - RESOL PLUS product image
+☐ product2.jpg - RESOL MOX product image
+☐ product3.jpg - RESOL LP product image
+☐ product4.jpg - RESOL P Gel product image
+
+FUNCTIONALITY TESTING:
+======================
+
+☐ 1. NAVIGATION
+   - Click "Home" - scrolls to home section
+   - Click "About Us" - scrolls to about section
+   - Click "Products" - scrolls to products section
+   - Click "Contact" - scrolls to contact section
+   - Mobile menu opens/closes properly
+
+☐ 2. CONTACT FORM
+   - Fill out all fields (Name, Email, Message)
+   - Click "Send Message"
+   - Should redirect to Formspree activation page
+   - Activate the form (first time only)
+   - Check email at dsr@ryttolpharma.in
+   - Confirm activation link in email
+   - Test form again - should show success message
+
+☐ 3. GOOGLE MAP
+   - Map loads correctly
+   - Shows Rohini Sector 35, Delhi location
+   - Can zoom in/out
+   - Can get directions
+
+☐ 4. RESPONSIVE DESIGN
+   - Test on desktop (full width)
+   - Test on tablet (medium width)
+   - Test on mobile phone (small width)
+   - All sections display properly
+   - Images scale correctly
+   - Text is readable on all devices
+
+BROWSER TESTING:
+================
+
+☐ Test on Chrome
+☐ Test on Firefox
+☐ Test on Edge
+☐ Test on Safari (if available)
+☐ Test on mobile browser
+
+VISUAL CHECKS:
+==============
+
+☐ 1. HOME SECTION
+   - Logo displays in navbar
+   - Hero image loads
+   - Text is readable
+   - Buttons work
+   - Gradient effects show
+
+☐ 2. ABOUT US SECTION
+   - Lab image displays
+   - Text is clear
+   - Feature checkmarks show
+   - Layout looks professional
+
+☐ 3. PRODUCTS SECTION
+   - All 4 product images display
+   - Product names correct
+   - Compositions show in green badges
+   - Descriptions are complete
+   - 5-star ratings show
+   - 2x2 grid on desktop
+   - Single column on mobile
+
+☐ 4. CONTACT SECTION
+   - Form fields work
+   - Email shows: dsr@ryttolpharma.in
+   - Address shows: Rohini Sector 35, Delhi 110042
+   - Google Map loads
+   - No phone/call section
+
+☐ 5. FOOTER
+   - Shows: © 2025 RYTTOL PHARMA. All rights reserved. | FDA Approved
+
+PERFORMANCE CHECKS:
+===================
+
+☐ Page loads quickly
+☐ Images are optimized (not too large)
+☐ No console errors (press F12 to check)
+☐ Smooth scrolling works
+☐ Animations are smooth
+
+SEO & METADATA:
+===============
+
+☐ Page title: "RYTTOL PHARMA - Premium Eye Care Solutions"
+☐ Favicon displays in browser tab
+
+COMMON ISSUES TO FIX:
+=====================
+
+IF IMAGES DON'T SHOW:
+- Check file names match exactly (case-sensitive)
+- Check files are in correct folder
+- Check file extensions (.jpg, .png)
+
+IF FORM DOESN'T WORK:
+- Complete Formspree activation (see CONTACT-FORM-SETUP.txt)
+- Check email address is correct
+- Check internet connection
+
+IF MAP DOESN'T LOAD:
+- Check internet connection
+- Map may take few seconds to load
+
+IF MOBILE MENU DOESN'T WORK:
+- Check JavaScript is enabled
+- Refresh the page
+- Clear browser cache
+
+FINAL STEPS BEFORE LAUNCH:
+===========================
+
+☐ 1. Add all 7 images to the folder
+☐ 2. Test contact form end-to-end
+☐ 3. Verify all product information
+☐ 4. Test on mobile device
+☐ 5. Check all links work
+☐ 6. Proofread all text content
+☐ 7. Test in different browsers
+☐ 8. Get feedback from colleague
+☐ 9. Make final adjustments
+☐ 10. LAUNCH! 🚀
+
+SUPPORT FILES:
+==============
+
+- CONTACT-FORM-SETUP.txt - Form activation guide
+- README.txt - General information
+
+QUICK FIX COMMANDS:
+===================
+
+If something breaks:
+1. Refresh browser (Ctrl + F5 or Cmd + Shift + R)
+2. Clear browser cache
+3. Check browser console for errors (F12)
+4. Verify all files are in correct location
+
+========================================
+Good luck with your launch!
+========================================
+
+Need help? Review the setup files or
+check browser console for error messages.
